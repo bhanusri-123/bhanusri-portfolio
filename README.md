@@ -10,7 +10,12 @@ bento-grid layout with a minimal cream and burgundy aesthetic.
 
 ## Live Portfolio
 
-Coming soon — Vercel deployment.
+[![Live Portfolio](https://img.shields.io/badge/Live-View_Portfolio-762b46?style=for-the-badge&logo=vercel&logoColor=white)](https://bhanusri-portfolio.vercel.app)
+
+Explore my projects, technical skills, professional experience,
+certifications and achievements through my interactive portfolio.
+
+**Website:** https://bhanusri-portfolio.vercel.app
 
 ## Features
 
