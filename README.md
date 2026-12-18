@@ -1,9 +1,196 @@
-# Bhanusri portfolio
-React + Vite. Run `npm install` then `npm run dev`. Build with `npm run build`. Deploy to Vercel with Vite preset and dist output. Hash navigation works on static hosting. Edit src/data.js to add verified social links, screenshots, certificate URLs and photo (place photo.jpg in public and set photo to /photo.jpg). Footer PDF button opens the browser print dialog; select Save as PDF to export all sections. Phone and email are public when deployed. Verify project descriptions and academic details before publishing.
+# Venigalla Bhanusri | Personal Portfolio
 
-## Content corrections
-Experience contains Aptpath only; 101GenAI is listed separately as training. Removed AWS and Palo Alto internships and their credentials. Review remaining courses against your certificates. Edit `profile.github`, `profile.linkedin`, `profile.phone`, `profile.email`, `profile.location` in src/data.js; both contact sections share these values. For each project, set `repo` to a verified GitHub URL or leave blank to hide the link. PDF export uses browser printing of the complete portfolio, not a direct PDF download. Test from Home, Work and About after installing dependencies. Build not verified here because npm registry is inaccessible.
+A modern, responsive personal portfolio showcasing my journey
+as a Computer Science and Engineering graduate, my technical
+skills, professional experience, certifications and projects
+across multiple domains of technology.
 
-Project filters: All Projects, Artificial Intelligence, Software Development, Machine Learning, Data Engineering. Print export always includes all projects.
+Built with React and Vite, the portfolio combines an interactive
+bento-grid layout with a minimal cream and burgundy aesthetic.
 
-Certificate viewer: put genuine JPG, PNG, WebP or PDF files in public/certificates/ and set the corresponding certificate object's url in src/data.js (for example /certificates/ibm.jpg). Empty URLs intentionally show no viewer link. Confirm all course names before publication.
+## Live Portfolio
+
+Coming soon — Vercel deployment.
+
+## Features
+
+- Modern and responsive bento-grid design
+- Light and dark theme support
+- Interactive project filtering
+- Detailed project descriptions and technology stacks
+- GitHub repository integration
+- Professional experience and education timeline
+- Technical skills categorized by domain
+- Interactive certificate viewer
+- Print-ready PDF portfolio booklet
+- Smooth transitions and hover animations
+- Responsive navigation and layouts
+
+## Technology Stack
+
+| Technology | Purpose |
+|------------|---------|
+| React.js | Component-based user interface |
+| Vite | Development and build tooling |
+| JavaScript | Application logic and interactivity |
+| HTML5 | Semantic page structure |
+| CSS3 | Styling, animations and responsive layouts |
+| Git & GitHub | Version control and source code management |
+| Vercel | Deployment and hosting |
+
+## Project Showcase
+
+The portfolio features 16 projects across four technical domains.
+
+### Artificial Intelligence
+
+- Employee Support AI
+- TalentAlign AI
+- Simple Disease Description Generator
+
+### Software Development
+
+- Fitness Management System
+- Shop Fusion - E-commerce
+- Finance Dashboard
+- To-Do Application
+- Image Pattern Generator
+- Vishnu Pharmacy
+
+### Machine Learning
+
+- Automated Grammar Scoring System
+- Store Sales Forecasting
+- Liver Cirrhosis Prediction
+- Crop Yield Prediction
+- Smart Traffic Violation Detection
+
+### Data Engineering
+
+- Chunked Order Event Pipeline
+- Trade Data Quality Checker
+
+## Portfolio Sections
+
+### Home
+
+A personal introduction, featured projects and an overview
+of my technical interests.
+
+### Work
+
+A comprehensive collection of projects with category-based
+filtering, detailed descriptions, technology stacks and
+source code links where available.
+
+### About Me
+
+An overview of my personal journey, professional experience,
+technical training, education, skills, certifications
+and achievements.
+
+### PDF Portfolio
+
+A professionally formatted, print-ready portfolio booklet
+that includes my profile, experience, skills, projects,
+certifications and achievements.
+
+## Project Structure
+
+```text
+bhanusri-portfolio/
+├── public/
+│   └── certificates/
+├── src/
+│   ├── data.js
+│   ├── main.jsx
+│   ├── style.css
+│   ├── PortfolioPDF.jsx
+│   └── portfolio-print.css
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/bhanusri-123/bhanusri-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd bhanusri-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+The portfolio is configured for deployment on Vercel.
+
+- Framework: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+
+## Design Philosophy
+
+Curiosity is my starting point, code is my playground,
+and building something meaningful is what keeps me going.
+I enjoy turning little "what ifs" into things that
+actually work.
+
+This portfolio reflects my approach to technology:
+continuous learning, creative problem-solving and
+building meaningful solutions.
+
+## Connect With Me
+
+**Venigalla Bhanusri**
+
+Computer Science and Engineering Graduate | Software & AI Engineer
+
+- GitHub: [bhanusri-123](https://github.com/bhanusri-123)
+- Email: [bhanusri.venigalla03@gmail.com](mailto:bhanusri.venigalla03@gmail.com)
+- Location: Vijayawada, India
+
+---
+
+Designed and developed by Venigalla Bhanusri.
